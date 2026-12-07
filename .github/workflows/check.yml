@@ -37,3 +37,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/setup
       - run: pnpm run checkTypes
+
+  windows:
+    name: Windows command shims
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - run: pnpm exec run-s --npm-path npm.cmd checkTypes
