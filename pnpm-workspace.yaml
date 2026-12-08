@@ -31,12 +31,19 @@ catalog:
 onlyBuiltDependencies:
   - unrs-resolver
 overrides:
+  "@eslint/config-array@0.23.5>minimatch": 11.0.11
+  "@npmcli/map-workspaces@3.0.6>glob": 14.0.8
+  "@npmcli/map-workspaces@3.0.6>minimatch": 11.0.11
+  "@npmcli/package-json@5.2.1>glob": 14.0.8
+  "@typescript-eslint/typescript-estree@8.59.0>minimatch": 11.0.11
+  eslint@10.2.1>minimatch: 11.0.11
   fast-uri@3.1.6: 3.1.9
   lodash@4.17.21: 4.18.1
   micromark-extension-math@3.1.0>katex: 0.18.2
   oxfmt@0.27.0>tinypool: 2.1.2
   tmp@0.0.33: 0.2.7
   undici-types: ^8.1.0
+  unified-engine@11.2.2>glob: 14.0.8
 
 packages:
   - packages/*
